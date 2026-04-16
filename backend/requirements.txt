@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+langgraph
+langchain
+python-dateutil
+groq
+python-dotenv

@@ -1,0 +1,180 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f3f4f6;
+}
+
+.container {
+  padding: 25px 40px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* GRID LAYOUT */
+.grid {
+  display: grid;
+  grid-template-columns: 2.3fr 1fr;
+  gap: 20px;
+}
+
+/* CARDS */
+.card,
+.ai-card {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.card-header {
+  background: #f1f5f9;
+  padding: 12px 16px;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* INPUTS */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #6366f1;
+}
+
+/* TEXTAREA */
+textarea {
+  min-height: 60px;
+  resize: none;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.half {
+  flex: 1;
+}
+
+/* BUTTONS */
+.voice-btn {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.small-btn {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTION */
+.section {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 10px;
+}
+
+.section-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* SUB BOX */
+.sub-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+/* RADIO */
+.radio-group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* AI PANEL */
+.ai-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* CHAT INPUT */
+.chat-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+}
+
+.chat-input button {
+  background: #6b7280;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SUGGESTIONS */
+.suggestions {
+  margin-top: 10px;
+}
+
+.suggest-title {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+ul {
+  margin: 5px 0 0 15px;
+  font-size: 13px;
+}
